@@ -10,16 +10,6 @@
 
 ---
 
-## 📊 Quick Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=malayacmalesed&show_icons=true&theme=dark&hide_border=true&count_private=true)
-
-</div>
-
----
-
 ## 👨‍💼 About
 
 Passionate Front-End Developer specializing in building responsive, user-friendly web applications using PHP Laravel. Focused on creating clean, maintainable code and delivering excellent user experiences across all devices.
